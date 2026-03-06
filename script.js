@@ -553,4 +553,4 @@ function updateDashboard(result) {
   });
 }
 
-window.addEventListener('DOMContentLoaded', () => findBtn.click());
+// window.addEventListener('DOMContentLoaded', () => findBtn.click());
